@@ -1,0 +1,1972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BIGGS_RESELL | Premium Products</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #050505;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: #00ff88;
+    filter: blur(180px);
+    opacity: 0.08;
+    top: -250px;
+    left: -200px;
+    z-index: -2;
+    pointer-events: none;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: #0066ff;
+    filter: blur(180px);
+    opacity: 0.06;
+    bottom: -250px;
+    right: -200px;
+    z-index: -2;
+    pointer-events: none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    padding: 20px 6%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(5,5,5,0.78);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 1000;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #00ff88;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00ff88;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 88vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    position: relative;
+}
+
+.hero-badge {
+    padding: 10px 18px;
+    border: 1px solid rgba(0,255,136,0.3);
+    background: rgba(0,255,136,0.06);
+    border-radius: 50px;
+    color: #00ff88;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    animation: fadeUp 0.7s ease;
+}
+
+.hero h1 {
+    margin-top: 25px;
+
+    font-size: clamp(55px, 11vw, 135px);
+
+    line-height: 0.9;
+
+    font-weight: 1000;
+
+    letter-spacing: -7px;
+
+    animation: fadeUp 1s ease;
+}
+
+.hero h1 span {
+    color: #00ff88;
+
+    text-shadow:
+        0 0 20px rgba(0,255,136,0.5),
+        0 0 60px rgba(0,255,136,0.25),
+        0 0 100px rgba(0,255,136,0.1);
+}
+
+.hero p {
+    margin-top: 30px;
+
+    color: #999;
+
+    font-size: 19px;
+
+    animation: fadeUp 1.2s ease;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+
+    animation: fadeUp 1.4s ease;
+}
+
+.hero-button {
+    display: inline-block;
+
+    padding: 16px 30px;
+
+    border-radius: 50px;
+
+    background: #00ff88;
+    color: #000;
+
+    text-decoration: none;
+
+    font-weight: 1000;
+
+    transition: 0.3s;
+
+    box-shadow: 0 0 0 rgba(0,255,136,0);
+}
+
+.hero-button:hover {
+    transform: translateY(-6px) scale(1.04);
+
+    box-shadow:
+        0 0 25px rgba(0,255,136,0.5),
+        0 0 70px rgba(0,255,136,0.2);
+}
+
+.hero-button.secondary {
+    background: rgba(255,255,255,0.06);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.hero-button.secondary:hover {
+    border-color: #00ff88;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    width: 90%;
+    max-width: 1450px;
+
+    margin: auto;
+
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title {
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 1000;
+    letter-spacing: -2px;
+}
+
+.section-title span {
+    color: #00ff88;
+}
+
+.section-subtitle {
+    margin-top: 12px;
+    color: #777;
+    font-size: 16px;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-container {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.search {
+    width: 100%;
+
+    padding: 19px 25px 19px 55px;
+
+    background: rgba(20,20,20,0.8);
+
+    border: 1px solid #242424;
+
+    border-radius: 16px;
+
+    color: white;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.search:focus {
+    border-color: #00ff88;
+
+    box-shadow:
+        0 0 25px rgba(0,255,136,0.12);
+}
+
+.search-icon {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #666;
+
+    font-size: 20px;
+}
+
+/* =========================
+   FILTERS
+========================= */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-bottom: 45px;
+
+    justify-content: center;
+}
+
+.filter-btn {
+    padding: 11px 18px;
+
+    background: #111;
+
+    color: #aaa;
+
+    border: 1px solid #252525;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    font-weight: 800;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #00ff88;
+    color: #000;
+
+    border-color: #00ff88;
+
+    box-shadow:
+        0 0 20px rgba(0,255,136,0.2);
+}
+
+/* =========================
+   CATEGORY
+========================= */
+
+.category-section {
+    margin-bottom: 80px;
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.category-name {
+    font-size: 30px;
+    font-weight: 1000;
+}
+
+.category-name span {
+    color: #00ff88;
+}
+
+.category-line {
+    height: 1px;
+    flex: 1;
+
+    margin-left: 25px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(0,255,136,0.4),
+        transparent
+    );
+}
+
+/* =========================
+   PRODUCT GRID
+========================= */
+
+.product-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fill, minmax(240px, 1fr));
+
+    gap: 22px;
+}
+
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.product-card {
+    position: relative;
+
+    background:
+        linear-gradient(
+            145deg,
+            #171717,
+            #090909
+        );
+
+    border: 1px solid #242424;
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+
+    animation: cardIn 0.7s ease both;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+
+    border-color:
+        rgba(0,255,136,0.45);
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,0.7),
+        0 0 30px rgba(0,255,136,0.06);
+}
+
+/* IMAGE */
+
+.product-image {
+    height: 240px;
+
+    background: #101010;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+.product-image::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent 55%,
+            rgba(0,0,0,0.65)
+        );
+
+    pointer-events: none;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.08);
+}
+
+/* PRODUCT INFO */
+
+.product-info {
+    padding: 22px;
+}
+
+.product-category {
+    color: #00ff88;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 8px;
+}
+
+.product-name {
+    font-size: 23px;
+
+    font-weight: 1000;
+
+    margin-bottom: 17px;
+}
+
+.product-description {
+    color: #777;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+.order-button {
+    display: block;
+
+    width: 100%;
+
+    padding: 13px;
+
+    text-align: center;
+
+    border-radius: 11px;
+
+    background: #00ff88;
+
+    color: #000;
+
+    text-decoration: none;
+
+    font-weight: 1000;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+.order-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 25px rgba(0,255,136,0.35);
+}
+
+/* =========================
+   NO RESULTS
+========================= */
+
+.no-results {
+    display: none;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    color: #777;
+}
+
+.no-results h3 {
+    color: white;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section {
+    text-align: center;
+
+    padding: 110px 20px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(0,255,136,0.08),
+            transparent 55%
+        );
+}
+
+.contact-section h2 {
+    font-size: clamp(40px, 6vw, 70px);
+
+    font-weight: 1000;
+}
+
+.contact-section h2 span {
+    color: #00ff88;
+}
+
+.contact-section p {
+    color: #777;
+
+    margin-top: 15px;
+}
+
+.socials {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 35px;
+}
+
+.social {
+    padding: 14px 22px;
+
+    border-radius: 12px;
+
+    border: 1px solid #292929;
+
+    background: #111;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 900;
+
+    transition: 0.3s;
+}
+
+.social:hover {
+    transform: translateY(-5px);
+
+    border-color: #00ff88;
+
+    color: #00ff88;
+
+    box-shadow:
+        0 10px 30px rgba(0,255,136,0.08);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 50px 20px;
+
+    text-align: center;
+
+    border-top: 1px solid #222;
+
+    color: #555;
+}
+
+footer strong {
+    color: white;
+}
+
+footer span {
+    color: #00ff88;
+}
+
+/* =========================
+   POPUP
+========================= */
+
+.modal {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.82);
+
+    backdrop-filter: blur(15px);
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    z-index: 5000;
+}
+
+.modal.active {
+    display: flex;
+
+    animation: fadeIn 0.25s ease;
+}
+
+.modal-box {
+    width: 100%;
+
+    max-width: 900px;
+
+    background: #101010;
+
+    border: 1px solid #292929;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    box-shadow:
+        0 40px 100px rgba(0,0,0,0.8);
+
+    animation: popup 0.35s ease;
+}
+
+.modal-image {
+    width: 100%;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.modal-content {
+    padding: 30px;
+}
+
+.modal-content h2 {
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+.modal-content p {
+    color: #888;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+.close-modal {
+    position: absolute;
+
+    top: 15px;
+    right: 15px;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    background: rgba(0,0,0,0.7);
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    z-index: 2;
+
+    transition: 0.3s;
+}
+
+.close-modal:hover {
+    background: #00ff88;
+
+    color: #000;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes popup {
+    from {
+        opacity: 0;
+        transform: scale(0.94) translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes cardIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    nav {
+        padding: 17px 5%;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero h1 {
+        letter-spacing: -4px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .hero-button {
+        width: 100%;
+    }
+
+    .section {
+        width: 92%;
+    }
+
+    .product-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .product-image {
+        height: 170px;
+    }
+
+    .product-info {
+        padding: 15px;
+    }
+
+    .product-name {
+        font-size: 17px;
+    }
+
+    .product-description {
+        font-size: 11px;
+    }
+
+    .category-name {
+        font-size: 22px;
+    }
+
+    .category-line {
+        margin-left: 15px;
+    }
+
+    .modal-image {
+        height: 300px;
+    }
+
+}
+
+@media (max-width: 430px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 240px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<nav>
+
+    <div class="logo">
+        BIGGS<span>_RESELL</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="#shop">SHOP</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+
+</nav>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-badge">
+        PREMIUM RESELLER
+    </div>
+
+    <h1>
+        BIGGS<span>_RESELL</span>
+    </h1>
+
+    <p>
+        Premium products. Better prices.
+    </p>
+
+    <div class="hero-buttons">
+
+        <a class="hero-button" href="#shop">
+            EXPLORE SHOP ↓
+        </a>
+
+        <a class="hero-button secondary" href="#contact">
+            CONTACT US
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SHOP
+========================= -->
+
+<section class="section" id="shop">
+
+    <div class="section-heading">
+
+        <h2 class="section-title">
+            THE <span>CATALOGUE</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Browse our latest products and brands.
+        </p>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="search-container">
+
+        <span class="search-icon">⌕</span>
+
+        <input
+            class="search"
+            id="searchBox"
+            type="text"
+            placeholder="Search products or brands..."
+            oninput="searchProducts()"
+        >
+
+    </div>
+
+
+    <!-- FILTERS -->
+
+    <div class="filters">
+
+        <button class="filter-btn active" onclick="filterCategory('all', this)">
+            ALL
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('electronics', this)">
+            ELECTRONICS
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('clothes', this)">
+            CLOTHES + JACKETS
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('shoes', this)">
+            SHOES
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('perfume', this)">
+            PERFUME
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('accessories', this)">
+            ACCESSORIES
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('bags', this)">
+            BAGS + WALLETS
+        </button>
+
+    </div>
+
+
+    <div id="catalogue"></div>
+
+
+    <div class="no-results" id="noResults">
+
+        <h3>
+            No products found
+        </h3>
+
+        <p>
+            Try searching for another brand or product.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="contact-section" id="contact">
+
+    <h2>
+        READY TO <span>ORDER?</span>
+    </h2>
+
+    <p>
+        Contact BIGGS_RESELL on your favourite platform.
+    </p>
+
+    <div class="socials">
+
+        <a
+            class="social"
+            href="https://instagram.com/biggs_resell"
+            target="_blank"
+        >
+            Instagram
+        </a>
+
+        <a
+            class="social"
+            href="https://www.tiktok.com/@biggs_resell"
+            target="_blank"
+        >
+            TikTok
+        </a>
+
+        <a
+            class="social"
+            href="https://www.snapchat.com/add/biggsy.jsy"
+            target="_blank"
+        >
+            Snapchat
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <strong>
+        BIGGS<span>_RESELL</span>
+    </strong>
+
+    <br><br>
+
+    Premium products. Better prices.
+
+    <br><br>
+
+    © 2026 BIGGS_RESELL
+
+</footer>
+
+
+<!-- =========================
+     PRODUCT MODAL
+========================= -->
+
+<div class="modal" id="productModal">
+
+    <div class="modal-box">
+
+        <button class="close-modal" onclick="closeModal()">
+            ×
+        </button>
+
+        <img
+            class="modal-image"
+            id="modalImage"
+            src=""
+            alt=""
+        >
+
+        <div class="modal-content">
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <a
+                class="order-button"
+                href="#contact"
+                onclick="closeModal()"
+            >
+                CONTACT TO ORDER →
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* ==========================================================
+   PRODUCT DATABASE
+========================================================== */
+
+const products = [
+
+    /* ================= ELECTRONICS ================= */
+
+    {
+        category: "electronics",
+        categoryName: "Electronics",
+        name: "AirPods",
+        image: "https://static1.xdaimages.com/wordpress/wp-content/uploads/2022/09/Apple-AirPods-Pro-2-on-black-background.jpg",
+        description: "Premium AirPods and Apple audio products."
+    },
+
+    {
+        category: "electronics",
+        categoryName: "Electronics",
+        name: "Watches",
+        image: "https://wallpaperaccess.com/full/1568237.jpg",
+        description: "Premium watches and accessories."
+    },
+
+    {
+        category: "electronics",
+        categoryName: "Electronics",
+        name: "JBL Speakers",
+        image: "https://www.pixelstalk.net/wp-content/uploads/2025/09/Black-modern-speaker-design-for-Jbl-Wallpapers.jpg",
+        description: "JBL speakers and premium audio products."
+    },
+
+    {
+        category: "electronics",
+        categoryName: "Electronics",
+        name: "Dyson Products",
+        image: "https://dyson-h.assetsadobe2.com/is/image/content/dam/dyson/campaigns/unveiled-2025/rcc/unveiled_web_homepage_reveal_static_global.jpg?$responsive$&cropPathE=desktop&fit=stretch,1&wid=1920",
+        description: "Dyson products and premium technology."
+    },
+
+
+    /* ================= CLOTHES ================= */
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Denim Tears",
+        image: "https://wallpapers.com/images/hd/denim-tears-brand-logo-nchprxlcx7anxu3w.jpg",
+        description: "Denim Tears clothing and jackets."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Ralph Lauren",
+        image: "https://static.vecteezy.com/system/resources/previews/023/871/268/original/polo-ralph-lauren-brand-logo-with-name-white-symbol-clothes-design-icon-abstract-illustration-with-black-background-free-vector.jpg",
+        description: "Ralph Lauren clothing and jackets."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Moncler",
+        image: "https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/1-moncler-new-art-britttney-johnson.jpg",
+        description: "Moncler clothing and jackets."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Louis Vuitton",
+        image: "https://static.vecteezy.com/system/resources/previews/021/059/823/original/louis-vuitton-logo-louis-vuitton-icon-on-black-background-free-vector.jpg",
+        description: "Louis Vuitton clothing and jackets."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Ami Paris",
+        image: "https://wallpapers-clan.com/wp-content/uploads/2026/03/ami-paris-black-wallpaper-preview.jpg",
+        description: "Ami Paris clothing."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Stone Island",
+        image: "https://i.pinimg.com/originals/c9/b8/f0/c9b8f0006c8753416b97de654a512812.jpg",
+        description: "Stone Island clothing and jackets."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Dior",
+        image: "https://wallpapercat.com/w/full/1/1/9/1261019-3840x2160-desktop-4k-dior-background-photo.jpg",
+        description: "Dior clothing and jackets."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Stussy",
+        image: "https://wallpaper.dog/large/962116.jpg",
+        description: "Stussy clothing."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Canada Goose",
+        image: "https://new.marchon.com/dam/jcr:8c8c1de3-707c-4d82-bd5f-8c4222dd56c9/Canada%20Goose%20Logo.jpg",
+        description: "Canada Goose jackets and clothing."
+    },
+
+    {
+        category: "clothes",
+        categoryName: "Clothes + Jackets",
+        name: "Corteiz",
+        image: "https://i.pinimg.com/originals/a9/05/42/a90542a4f4ba812d9aead70aa25542ff.png",
+        description: "Corteiz clothing."
+    },
+
+
+    /* ================= SHOES ================= */
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "Nike",
+        image: "https://wallpapers.com/images/hd/black-nike-1920-x-1080-6faleo2taasc2bvg.jpg",
+        description: "Nike footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "Jordan",
+        image: "https://wallpapers.com/images/hd/black-nike-1920-x-1080-6faleo2taasc2bvg.jpg",
+        description: "Jordan footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "Adidas",
+        image: "https://th.bing.com/th/id/R.7dbd475618ede9596808560157b02609?rik=4UpsAHO2yWdk5Q&riu=http%3a%2f%2fwww.coolhdwallpapers.net%2fgallery%2fadidas-logo-black-background-wallpaper.jpg&ehk=nLwErEMDIKps3Cilshtuc469OS295PnDo0K4Wkd15Vw%3d&risl=&pid=ImgRaw&r=0",
+        description: "Adidas footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "New Balance",
+        image: "https://wallpapers.com/images/featured/yt9f0qrc69r0lku9.jpg",
+        description: "New Balance footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "ASICS",
+        image: "https://tse1.mm.bing.net/th/id/OIP.bZsG-aEF3ViP6X1MoH-e_wHaNK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+        description: "ASICS footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "Louis Vuitton",
+        image: "https://static.vecteezy.com/system/resources/previews/023/871/144/original/louis-vuitton-brand-logo-fashion-white-with-name-design-symbol-clothes-illustration-with-black-background-free-vector.jpg",
+        description: "Louis Vuitton footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "Balenciaga",
+        image: "https://fontsonic.com/wp-content/uploads/2023/03/Balenciaga-Font-Famiyl-Free-Download-300x191.jpg",
+        description: "Balenciaga footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "Dior",
+        image: "https://st5.depositphotos.com/38540216/65470/v/450/depositphotos_654703958-stock-illustration-christian-dior-brand-logo-white.jpg",
+        description: "Dior footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "UGG",
+        image: "https://logos-world.net/wp-content/uploads/2023/01/UGG-Symbol.png",
+        description: "UGG footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "Alexander McQueen",
+        image: "https://i.pinimg.com/originals/b3/1e/89/b31e8971d1ab0d40ba8369175dc9a27c.jpg",
+        description: "Alexander McQueen footwear."
+    },
+
+    {
+        category: "shoes",
+        categoryName: "Shoes",
+        name: "Gucci",
+        image: "https://tse2.mm.bing.net/th/id/OIP.ONWpJZr-c7cZ3b7Z1iVDlwHaN3?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+        description: "Gucci footwear."
+    },
+
+
+    /* ================= PERFUME ================= */
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "Dior",
+        image: "https://static.vecteezy.com/system/resources/previews/023/599/596/large_2x/christian-dior-logo-brand-white-design-symbol-luxury-clothes-fashion-illustration-with-black-background-free-vector.jpg",
+        description: "Dior fragrances."
+    },
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "Tom Ford",
+        image: "https://i.pinimg.com/236x/e8/4e/a4/e84ea4d5eaa03764543236aa00f560c8.jpg?nii=t",
+        description: "Tom Ford fragrances."
+    },
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "Valentino",
+        image: "https://static.vecteezy.com/system/resources/previews/024/131/240/original/valentino-brand-symbol-white-logo-clothes-design-icon-abstract-illustration-with-black-background-free-vector.jpg",
+        description: "Valentino fragrances."
+    },
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "Maison Francis",
+        image: "https://parfumsamples.be/cdn/shop/files/logo-maison-francis-kurkdijan-black-parfumsamples_1024x1024.png?v=1694040529",
+        description: "Maison Francis Kurkdjian fragrances."
+    },
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "Creed",
+        image: "https://www.parfuemerie-wiedemann.de/media/wysiwyg/luxury/Creed_Logo.gif",
+        description: "Creed fragrances."
+    },
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "Jean Paul",
+        image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cc666b69-c620-4fd0-96c1-a1ceefa8b3e3/dq4pyx-bc52a152-e545-488b-83d3-05500d82eb56.jpg/v1/fill/w_792,h_792,q_75,strp/jpaul_logo_by_jpaul_dq4pyx-fullview.jpg",
+        description: "Jean Paul fragrances."
+    },
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "Chanel",
+        image: "https://static.vecteezy.com/system/resources/previews/023/400/668/original/chanel-logo-symbol-brand-clothes-with-name-white-design-fashion-illustration-with-black-background-free-vector.jpg",
+        description: "Chanel fragrances."
+    },
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "YSL",
+        image: "https://static.vecteezy.com/system/resources/previews/024/131/511/original/ysl-yves-saint-laurent-brand-logo-white-symbol-clothes-design-icon-abstract-illustration-with-black-background-free-vector.jpg",
+        description: "Yves Saint Laurent fragrances."
+    },
+
+    {
+        category: "perfume",
+        categoryName: "Perfume",
+        name: "Louis Vuitton",
+        image: "https://static.vecteezy.com/system/resources/previews/023/871/629/non_2x/louis-vuitton-brand-logo-name-white-symbol-design-clothes-fashion-illustration-with-black-background-free-vector.jpg",
+        description: "Louis Vuitton fragrances."
+    },
+
+
+    /* ================= ACCESSORIES ================= */
+
+    {
+        category: "accessories",
+        categoryName: "Accessories",
+        name: "Louis Vuitton",
+        image: "https://static.vecteezy.com/system/resources/previews/023/871/629/non_2x/louis-vuitton-brand-logo-name-white-symbol-design-clothes-fashion-illustration-with-black-background-free-vector.jpg",
+        description: "Louis Vuitton accessories."
+    },
+
+    {
+        category: "accessories",
+        categoryName: "Accessories",
+        name: "Prada",
+        image: "https://logos-world.net/wp-content/uploads/2020/05/Prada-Emblem-700x394.jpg",
+        description: "Prada accessories."
+    },
+
+    {
+        category: "accessories",
+        categoryName: "Accessories",
+        name: "Gucci",
+        image: "https://static.vecteezy.com/system/resources/previews/023/869/455/non_2x/gucci-logo-brand-symbol-name-white-design-clothes-fashion-illustration-with-black-background-free-vector.jpg",
+        description: "Gucci accessories."
+    },
+
+    {
+        category: "accessories",
+        categoryName: "Accessories",
+        name: "Burberry",
+        image: "https://tse1.mm.bing.net/th/id/OIP.Bp9--ZorgBLspQaYGMQ9gwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+        description: "Burberry accessories."
+    },
+
+    {
+        category: "accessories",
+        categoryName: "Accessories",
+        name: "Cartier",
+        image: "https://i.pinimg.com/originals/44/ed/57/44ed5720ddf5371ce4e27cf2c70fb798.jpg",
+        description: "Cartier accessories."
+    },
+
+    {
+        category: "accessories",
+        categoryName: "Accessories",
+        name: "Moncler",
+        image: "https://i.pinimg.com/736x/10/05/3a/10053a48d57785b32afcf034b0c561c1.jpg",
+        description: "Moncler accessories."
+    },
+
+    {
+        category: "accessories",
+        categoryName: "Accessories",
+        name: "Ralph Lauren",
+        image: "https://static.vecteezy.com/system/resources/previews/023/867/299/large_2x/ralph-lauren-brand-symbol-with-name-white-logo-clothes-design-icon-abstract-illustration-with-black-background-free-vector.jpg",
+        description: "Ralph Lauren accessories."
+    },
+
+    {
+        category: "accessories",
+        categoryName: "Accessories",
+        name: "Hermes",
+        image: "https://tse2.mm.bing.net/th/id/OIP.-XFWWFlvwmG2uhrTkWvX3AHaNy?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+        description: "Hermes accessories."
+    },
+
+
+    /* ================= BAGS ================= */
+
+    {
+        category: "bags",
+        categoryName: "Bags + Wallets",
+        name: "Bags",
+        image: "",
+        description: "Premium designer bags."
+    },
+
+    {
+        category: "bags",
+        categoryName: "Bags + Wallets",
+        name: "Wallets",
+        image: "",
+        description: "Premium designer wallets."
+    }
+
+];
+
+
+/* ==========================================================
+   CATEGORY ORDER
+========================================================== */
+
+const categoryOrder = [
+    "electronics",
+    "clothes",
+    "shoes",
+    "perfume",
+    "accessories",
+    "bags"
+];
+
+
+/* ==========================================================
+   RENDER PRODUCTS
+========================================================== */
+
+let currentCategory = "all";
+
+
+function renderProducts() {
+
+    const catalogue =
+        document.getElementById("catalogue");
+
+    const search =
+        document
+        .getElementById("searchBox")
+        .value
+        .toLowerCase()
+        .trim();
+
+    catalogue.innerHTML = "";
+
+    let visibleProducts = 0;
+
+
+    categoryOrder.forEach(category => {
+
+        const categoryProducts =
+            products.filter(product => {
+
+                const matchesCategory =
+                    currentCategory === "all" ||
+                    product.category === currentCategory;
+
+                const matchesSearch =
+                    product.name
+                    .toLowerCase()
+                    .includes(search) ||
+
+                    product.categoryName
+                    .toLowerCase()
+                    .includes(search);
+
+                return matchesCategory && matchesSearch;
+
+            });
+
+
+        if (categoryProducts.length === 0) {
+            return;
+        }
+
+
+        visibleProducts += categoryProducts.length;
+
+
+        const section =
+            document.createElement("div");
+
+        section.className =
+            "category-section";
+
+
+        const header =
+            document.createElement("div");
+
+        header.className =
+            "category-header";
+
+
+        const title =
+            document.createElement("h3");
+
+        title.className =
+            "category-name";
+
+
+        const categoryTitle =
+            categoryProducts[0].categoryName;
+
+        title.innerHTML =
+            categoryTitle
+            .replace(
+                " + ",
+                ' <span>+</span> '
+            );
+
+
+        const line =
+            document.createElement("div");
+
+        line.className =
+            "category-line";
+
+
+        header.appendChild(title);
+
+        header.appendChild(line);
+
+
+        const grid =
+            document.createElement("div");
+
+        grid.className =
+            "product-grid";
+
+
+        categoryProducts.forEach(
+            (product, index) => {
+
+                const card =
+                    document.createElement("div");
+
+                card.className =
+                    "product-card";
+
+                card.style.animationDelay =
+                    `${index * 0.05}s`;
+
+
+                let imageHTML = "";
+
+                if (product.image) {
+
+                    imageHTML = `
+                        <img
+                            src="${product.image}"
+                            alt="${product.name}"
+                            loading="lazy"
+                        >
+                    `;
+
+                } else {
+
+                    imageHTML = `
+                        <div style="
+                            width:100%;
+                            height:100%;
+                            display:flex;
+                            align-items:center;
+                            justify-content:center;
+                            color:#00ff88;
+                            font-size:50px;
+                            font-weight:1000;
+                            background:
+                            radial-gradient(
+                                circle,
+                                rgba(0,255,136,0.12),
+                                transparent 65%
+                            );
+                        ">
+                            ${product.name === "Bags" ? "👜" : "👛"}
+                        </div>
+                    `;
+
+                }
+
+
+                card.innerHTML = `
+
+                    <div
+                        class="product-image"
+                        onclick='openModal(${JSON.stringify(product)})'
+                        style="cursor:pointer"
+                    >
+                        ${imageHTML}
+                    </div>
+
+                    <div class="product-info">
+
+                        <div class="product-category">
+                            ${product.categoryName}
+                        </div>
+
+                        <div class="product-name">
+                            ${product.name}
+                        </div>
+
+                        <div class="product-description">
+                            ${product.description}
+                        </div>
+
+                        <button
+                            class="order-button"
+                            onclick='openModal(${JSON.stringify(product)})'
+                        >
+                            VIEW PRODUCT →
+                        </button>
+
+                    </div>
+
+                `;
+
+
+                grid.appendChild(card);
+
+            }
+        );
+
+
+        section.appendChild(header);
+
+        section.appendChild(grid);
+
+        catalogue.appendChild(section);
+
+    });
+
+
+    const noResults =
+        document.getElementById("noResults");
+
+
+    if (visibleProducts === 0) {
+
+        noResults.style.display =
+            "block";
+
+    } else {
+
+        noResults.style.display =
+            "none";
+
+    }
+
+}
+
+
+/* ==========================================================
+   SEARCH
+========================================================== */
+
+function searchProducts() {
+
+    renderProducts();
+
+}
+
+
+/* ==========================================================
+   CATEGORY FILTER
+========================================================== */
+
+function filterCategory(category, button) {
+
+    currentCategory =
+        category;
+
+
+    document
+        .querySelectorAll(".filter-btn")
+        .forEach(btn => {
+
+            btn.classList.remove("active");
+
+        });
+
+
+    button.classList.add("active");
+
+
+    renderProducts();
+
+
+    document
+        .getElementById("shop")
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+
+}
+
+
+/* ==========================================================
+   PRODUCT MODAL
+========================================================== */
+
+function openModal(product) {
+
+    const modal =
+        document.getElementById(
+            "productModal"
+        );
+
+    const image =
+        document.getElementById(
+            "modalImage"
+        );
+
+    const title =
+        document.getElementById(
+            "modalTitle"
+        );
+
+    const description =
+        document.getElementById(
+            "modalDescription"
+        );
+
+
+    if (product.image) {
+
+        image.src =
+            product.image;
+
+        image.style.display =
+            "block";
+
+    } else {
+
+        image.style.display =
+            "none";
+
+    }
+
+
+    title.textContent =
+        product.name;
+
+
+    description.textContent =
+        product.description;
+
+
+    modal.classList.add(
+        "active"
+    );
+
+    document.body.style.overflow =
+        "hidden";
+
+}
+
+
+function closeModal() {
+
+    const modal =
+        document.getElementById(
+            "productModal"
+        );
+
+    modal.classList.remove(
+        "active"
+    );
+
+    document.body.style.overflow =
+        "";
+
+}
+
+
+/* ==========================================================
+   CLOSE MODAL WHEN CLICKING OUTSIDE
+========================================================== */
+
+document
+    .getElementById("productModal")
+    .addEventListener(
+        "click",
+        function(event) {
+
+            if (
+                event.target === this
+            ) {
+
+                closeModal();
+
+            }
+
+        }
+    );
+
+
+/* ==========================================================
+   ESC KEY CLOSE
+========================================================== */
+
+document.addEventListener(
+    "keydown",
+    function(event) {
+
+        if (
+            event.key === "Escape"
+        ) {
+
+            closeModal();
+
+        }
+
+    }
+);
+
+
+/* ==========================================================
+   START WEBSITE
+========================================================== */
+
+renderProducts();
+
+</script>
+
+</body>
+</html>
